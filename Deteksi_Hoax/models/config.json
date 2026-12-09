@@ -1,0 +1,13 @@
+{
+    "MAX_LEN": 15,
+    "MAX_WORDS": 20000,
+    "vocab_size": 19291,
+    "OOV_INDEX": 1,
+    "padding": "post",
+    "truncating": "post",
+    "threshold": 0.5,
+    "label_mapping": {
+        "0": "Valid",
+        "1": "Hoaks"
+    }
+}
